@@ -1,4 +1,4 @@
-# Experiment 2: Design and Develop a Serverless Application Using Amazon S3
+# Experiment 1: Design and Develop a Serverless Application Using Amazon S3
 
 ## Aim
 To design and develop a serverless application using Amazon S3, AWS Lambda and AWS Step Functions.
