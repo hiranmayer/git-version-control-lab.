@@ -1,5 +1,5 @@
 
-# Experiment: AWS Lambda Function Using Python
+# Experiment 4: AWS Lambda Function Using Python
 
 ## Question
 Develop a Python-based AWS Lambda function using AWS SDK to automate cloud operations.
