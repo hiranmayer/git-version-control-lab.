@@ -1,4 +1,4 @@
-# Experiment: Design and Configure an AWS EC2 Linux Instance Using SSH
+# Experiment 2: Design and Configure an AWS EC2 Linux Instance Using SSH
 
 ## Aim
 To design and configure an AWS EC2 instance with a Linux operating system, and demonstrate launching, accessing, and managing the Linux-based virtual machine using SSH.
