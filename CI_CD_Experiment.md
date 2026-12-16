@@ -1,4 +1,3 @@
-
 # Experiment: Automated Application Deployment Using CI/CD Pipeline
 
 ## Aim
@@ -9,7 +8,7 @@ To design and implement an automated application deployment solution using AWS C
 - Amazon S3
 - AWS CodeCommit
 - AWS CodePipeline
-- HTML file (index.html)
+- HTML file (`index.html`)
 
 ## Procedure
 
@@ -31,7 +30,7 @@ To design and implement an automated application deployment solution using AWS C
 
 ### Step 3: Configure Bucket Permissions
 1. Open the Permissions tab.
-2. Edit Block public access settings and disable the blocking.
+2. Edit Block public access settings and disable the blocking for this demonstration.
 3. Add the following bucket policy:
 
 ```json
@@ -46,14 +45,14 @@ To design and implement an automated application deployment solution using AWS C
     }
   ]
 }
+```
 
+4. Save the policy.
 
-
-
-### Step 2: CodeCommit: Repository with index.html
+### Step 4: CodeCommit – Repository with index.html
 1. Open AWS CodeCommit.
 2. Click Create repository.
-3. Enter repository name `dept-site`.
+3. Enter repository name: `dept-site`.
 4. Click Create repository.
 5. Create a file named `index.html` and add the following code.
 
@@ -75,11 +74,11 @@ To design and implement an automated application deployment solution using AWS C
 
 6. Commit the file to the `main` branch.
 
-### Step 3: Create and Configure the Pipeline
+### Step 5: Create and Configure the Pipeline
 1. Open AWS CodePipeline.
 2. Click Create pipeline.
 3. Select Build custom pipeline and click Next.
-4. Enter pipeline name `dept-site-pipeline`.
+4. Enter pipeline name: `dept-site-pipeline`.
 5. Select V2 as the pipeline type.
 6. Select the service role option used during setup and proceed.
 7. Under Source, select AWS CodeCommit.
@@ -93,14 +92,14 @@ To design and implement an automated application deployment solution using AWS C
 15. Click Next and Create pipeline.
 16. Wait until Source and Deploy show Succeeded.
 
-### Step 4: Verify Initial Deployment
+### Step 6: Verify Initial Deployment
 1. Open Amazon S3.
 2. Select bucket `cicd-068`.
 3. Go to Properties.
 4. Find Static website hosting and open the Bucket website endpoint.
 5. Verify that the page displays Version 1.
 
-### Step 5: Automatic Update
+### Step 7: Automatic Update
 1. Open AWS CodeCommit and select repository `dept-site`.
 2. Open `index.html` and click Edit.
 3. Change Version 1 to Version 2.
@@ -135,6 +134,3 @@ AWS CodeCommit → AWS CodePipeline → Amazon S3 → Static Website
 ## Result
 
 Successfully designed and implemented an automated application deployment solution using AWS CodeCommit, AWS CodePipeline and Amazon S3. The changes committed to the CodeCommit repository automatically triggered the pipeline, and the updated Version 2 website was successfully deployed and verified.
-
-```
-
